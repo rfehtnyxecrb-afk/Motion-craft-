@@ -1,0 +1,6 @@
+{
+  "name": "Motion Craft",
+  "description": "Free on-device mobile motion graphics and video editor with keyframes, 3D extrusion, 3D camera, effects, and watermark-free MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
